@@ -3,7 +3,7 @@
 
 ## 1. Project Overview
 
-This was a comprehensive **group project** for my ["Data Intensive Computing"] course as part of my Master's in Computer Science.
+This was a comprehensive **group project** for my "Data Intensive Computing" course as part of my Master's in Computer Science.
 
 The goal was to build a complete, end-to-end system from scratch that could analyze a customer dataset, train a machine learning model, and serve real-time predictions through a full-stack web application.
 
